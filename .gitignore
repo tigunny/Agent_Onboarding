@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.pem
+*.key
+.venv/
+.DS_Store
+runs/*
+!runs/invoice-reconciliation-agent/
+!runs/invoice-reconciliation-agent/**

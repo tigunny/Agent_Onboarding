@@ -1,0 +1,3 @@
+-- Draft only. A human applies reviewed grants after Gate B.
+-- [fill] Replace this line with the proposed least-privilege SQL or a reference to a reviewed non-SQL policy.
+-- Include scope, limits, expiration, checks and rollback. Never put passwords here.
